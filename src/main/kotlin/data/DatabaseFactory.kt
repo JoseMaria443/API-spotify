@@ -13,9 +13,9 @@ object DatabaseFactory {
 
     fun init() {
         val driverClassName = "org.postgresql.Driver"
-        val jdbcURL = System.getenv("DB_URL") ?: "jdbc:postgresql://localhost:5432/artistasdb"
-        val user = System.getenv("DB_USER") ?: "postgres"
-        val password = System.getenv("DB_PASSWORD") ?: "postgres"
+        val jdbcURL = System.getenv("DB_URL") ?: "jdbc:postgresql://database-2.ctzt1juf2v47.us-east-1.rds.amazonaws.com:5432/postgres"
+        val user = System.getenv("DB_USER") ?: "prueba"
+        val password = System.getenv("DB_PASSWORD") ?: "chema3001"
         
         val database = Database.connect(jdbcURL, driverClassName, user, password)
 
